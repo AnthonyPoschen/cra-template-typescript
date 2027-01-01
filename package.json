@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "lint:css": "npm --prefix tools/stylelint run --silent lint"
+  },
   "name":"cra-template-testing",
   "private": true,
   "version": "1.0.0",
